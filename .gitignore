@@ -1,0 +1,17 @@
+# Compiled files
+*.out
+*.exe
+*.o
+*.obj
+
+# Debug files
+*.log
+
+# VS Code
+.vscode/
+
+# Mac/Linux system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
