@@ -8,6 +8,7 @@ int main()
     float PI = 3.14;
     double AndromedaM31 = 2 * 10 ^ 19;
     bool isSafe = false;
+    char grade = 'A';
 
     cout << isSafe;
 }
